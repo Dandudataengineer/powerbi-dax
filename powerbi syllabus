@@ -1,0 +1,330 @@
+Module 1: Power BI Fundamentals
+Topics
+What is Power BI?
+Business Intelligence (BI)
+Power BI Ecosystem
+Power BI Architecture
+Power BI Desktop
+Power BI Service
+Power BI Mobile
+Power BI Report Server
+Subtopics
+Import vs DirectQuery
+Power BI Components
+Datasets
+Reports
+Dashboards
+Workspaces
+Apps
+Module 2: Data Sources & Connections
+Topics
+Connecting Data Sources
+Subtopics
+Excel
+CSV
+Text Files
+SQL Server
+Oracle
+MySQL
+PostgreSQL
+SAP
+SharePoint
+Azure
+Web APIs
+Concepts
+Import Mode
+DirectQuery
+Live Connection
+Composite Models
+Module 3: Power Query (ETL)
+Topics
+Data Cleaning
+Data Transformation
+Subtopics
+Remove Duplicates
+Rename Columns
+Change Data Types
+Split Columns
+Merge Columns
+Fill Down
+Fill Up
+Replace Values
+Pivot
+Unpivot
+Group By
+Advanced
+Merge Queries
+Append Queries
+Parameters
+Query Folding
+Custom Columns
+Conditional Columns
+Module 4: Data Modeling
+Topics
+Building Data Models
+Subtopics
+Fact Tables
+Dimension Tables
+Star Schema
+Snowflake Schema
+Relationships
+One-to-One
+One-to-Many
+Many-to-Many
+Cardinality
+Single Direction
+Both Direction
+Advanced
+Bridge Tables
+Role Playing Dimensions
+Surrogate Keys
+
+Data Modeling is one of the most important Power BI skills.
+
+Module 5: DAX Fundamentals
+Topics
+Calculated Columns
+Measures
+Calculated Tables
+Basic DAX Functions
+Aggregation
+SUM
+AVERAGE
+MIN
+MAX
+COUNT
+DISTINCTCOUNT
+Logical
+IF
+SWITCH
+AND
+OR
+Text
+LEFT
+RIGHT
+MID
+LEN
+CONCATENATE
+Date
+TODAY
+NOW
+YEAR
+MONTH
+DAY
+Module 6: Intermediate DAX
+Topics
+Context
+Row Context
+Filter Context
+Important Functions
+CALCULATE
+FILTER
+ALL
+ALLEXCEPT
+VALUES
+RELATED
+RELATEDTABLE
+Variables
+VAR
+RETURN
+
+These are among the most important DAX concepts.
+
+Module 7: Advanced DAX
+Time Intelligence
+Functions
+TOTALYTD
+TOTALQTD
+TOTALMTD
+SAMEPERIODLASTYEAR
+DATEADD
+DATESYTD
+Ranking
+RANKX
+Iterators
+SUMX
+AVERAGEX
+COUNTX
+Advanced
+CROSSFILTER
+USERELATIONSHIP
+TREATAS
+Calculation Groups
+Module 8: Visualizations
+Charts
+Basic
+Table
+Matrix
+Card
+KPI
+Comparison
+Bar Chart
+Column Chart
+Line Chart
+Distribution
+Histogram
+Scatter Plot
+Geographic
+Map
+Filled Map
+Advanced
+Waterfall
+Funnel
+Gauge
+Decomposition Tree
+Key Influencers
+Module 9: Report Development
+Topics
+Formatting
+Themes
+Layout
+Branding
+Navigation
+Drill Down
+Drill Through
+Tooltips
+Bookmarks
+Buttons
+Filters
+Visual Filters
+Page Filters
+Report Filters
+Slicers
+Module 10: Dashboard Design
+Topics
+KPI Dashboard
+Sales Dashboard
+HR Dashboard
+Finance Dashboard
+Executive Dashboard
+Best Practices
+Data Storytelling
+Color Usage
+User Experience
+Mobile Layout
+Module 11: Power BI Service
+Topics
+Publishing
+Publish Reports
+Create Dashboards
+Sharing
+Workspaces
+Apps
+Permissions
+Refresh
+Scheduled Refresh
+Gateway
+Module 12: Security
+Topics
+Row Level Security (RLS)
+Subtopics
+Static RLS
+Dynamic RLS
+Permissions
+Viewer
+Contributor
+Member
+Admin
+Module 13: Performance Optimization
+Topics
+Performance Analyzer
+Query Reduction
+Optimization
+Star Schema
+Remove Unused Columns
+Reduce Cardinality
+Optimize DAX
+Query Folding
+Module 14: Power BI Administration
+Topics
+Tenant Settings
+Capacity Management
+Audit Logs
+Usage Metrics
+Governance
+Module 15: Power BI + Fabric
+Topics
+Microsoft Fabric
+OneLake
+Lakehouse
+Warehouse
+Dataflows Gen2
+Integration
+Fabric + Power BI
+Fabric + Data Engineering
+Fabric + Data Science
+Module 16: Real-Time Projects
+Project 1
+
+Sales Dashboard
+
+Project 2
+
+HR Analytics Dashboard
+
+Project 3
+
+Financial Dashboard
+
+Project 4
+
+Supply Chain Dashboard
+
+Project 5
+
+Customer Churn Dashboard
+
+Project 6
+
+E-commerce Dashboard
+
+Interview Topics (Must Know)
+SQL
+Joins
+CTE
+Window Functions
+Subqueries
+Power Query
+Merge
+Append
+Pivot
+Unpivot
+Data Modeling
+Star Schema
+Relationships
+DAX
+CALCULATE
+FILTER
+ALL
+SUMX
+RANKX
+Time Intelligence
+Power BI Service
+Workspaces
+Gateway
+RLS
+Refresh
+90-Day Learning Plan
+Month 1
+Power BI Basics
+Data Loading
+Power Query
+Visualizations
+Month 2
+Data Modeling
+DAX Basics
+DAX Intermediate
+Dashboard Building
+Month 3
+Advanced DAX
+RLS
+Power BI Service
+Real-Time Projects
+Interview Preparation
+
+For Power BI jobs, focus heavily on:
+SQL (30%) + Data Modeling (25%) + DAX (25%) + Power Query (10%) + Visualization & Service (10%). This combination is what most Power BI interviews test.
+
+Also watch this comprehensive course:
+
+And for DAX specifically:
